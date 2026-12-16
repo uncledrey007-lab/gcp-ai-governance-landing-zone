@@ -21,7 +21,7 @@ resource "google_data_loss_prevention_deidentify_template" "eu_pii_mask" {
     info_type_transformations {
       transformations {
         primitive_transformation {
-          replace_with_info_type_config {}
+          replace_with_info_type_config = true
         }
       }
     }
