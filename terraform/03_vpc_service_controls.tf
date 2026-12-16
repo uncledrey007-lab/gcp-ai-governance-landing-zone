@@ -9,13 +9,13 @@ resource "google_access_context_manager_service_perimeter" "ai_perimeter" {
       "projects/${var.data_project_number}"
     ]
     restricted_services = [
-      "https://googleapis.com",
-      "https://googleapis.com",
-      "https://googleapis.com"
+      "aiplatform.googleapis.com",
+      "bigquery.googleapis.com",
+      "storage.googleapis.com"
     ]
     vpc_accessible_services {
       enable_restriction = true
-      allowed_services   = ["https://googleapis.com", "https://googleapis.com", "https://googleapis.com"]
+      allowed_services   = ["aiplatform.googleapis.com", "bigquery.googleapis.com", "storage.googleapis.com"]
     }
   }
 }
