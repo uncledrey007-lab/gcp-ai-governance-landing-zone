@@ -13,9 +13,5 @@ resource "google_access_context_manager_service_perimeter" "ai_perimeter" {
       "bigquery.googleapis.com",
       "storage.googleapis.com"
     ]
-    vpc_accessible_services {
-      enable_restriction = true
-      allowed_services   = ["aiplatform.googleapis.com", "bigquery.googleapis.com", "storage.googleapis.com"]
-    }
   }
 }
