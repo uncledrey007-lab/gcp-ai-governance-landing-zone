@@ -15,13 +15,15 @@ resource "google_data_loss_prevention_inspect_template" "eu_pii_inspect" {
 resource "google_data_loss_prevention_deidentify_template" "eu_pii_mask" {
   parent       = "projects/${var.project_id}/locations/${var.region}"
   template_id  = "deid-crypto-hash-prod"
-  display_name = "Deterministic Pseudonymization"
+  display_name = "Deterministic PII Redaction"
 
   deidentify_config {
     info_type_transformations {
       transformations {
         primitive_transformation {
-          replace_with_info_type_config = true
+          character_mask_config {
+            masking_character = "*"
+          }
         }
       }
     }
