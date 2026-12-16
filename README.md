@@ -2,6 +2,8 @@
 
 An enterprise-grade, production-ready **Google Cloud Platform (GCP)** Terraform architecture designed to enforce Zero-Trust security, inline PII protection, and automated threat quarantine for AI agents and Vertex AI workloads.
 
+![Zero-Trust Enterprise AI Governance & SecOps Architecture](assets/architecture.png)
+
 ---
 
 ## 🏗️ 6-Stage Security Architecture Pipeline
@@ -19,6 +21,8 @@ An enterprise-grade, production-ready **Google Cloud Platform (GCP)** Terraform 
 
 ```text
 ├── README.md
+├── assets/
+│   └── architecture.png
 └── terraform/
     ├── versions.tf
     ├── variables.tf
@@ -37,7 +41,12 @@ An enterprise-grade, production-ready **Google Cloud Platform (GCP)** Terraform 
 ```bash
 cd terraform
 terraform init
-terraform plan -var="project_id=YOUR_PROJECT_ID" -var="project_number=YOUR_PROJECT_NUMBER" -var="org_id=YOUR_ORG_ID" -var="access_policy_id=YOUR_ACCESS_POLICY_ID"
+terraform plan \
+  -var="project_id=YOUR_PROJECT_ID" \
+  -var="project_number=YOUR_PROJECT_NUMBER" \
+  -var="data_project_number=YOUR_DATA_PROJECT_NUMBER" \
+  -var="org_id=YOUR_ORG_ID" \
+  -var="access_policy_id=YOUR_ACCESS_POLICY_ID"
 ```
 
 ---
