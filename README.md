@@ -1,8 +1,6 @@
 # 🛡️ GCP Zero-Trust AI Governance & SecOps Landing Zone
 
 [![DevSecOps CI](https://github.com/uncledrey007-lab/gcp-ai-governance-landing-zone/actions/workflows/terraform-ci.yml/badge.svg)](https://github.com/uncledrey007-lab/gcp-ai-governance-landing-zone/actions/workflows/terraform-ci.yml)
-![License](https://shields.io)
-![Region](https://shields.io)
 
 Production-ready **Google Cloud Platform** Terraform modules enforcing Zero-Trust security, inline PII masking, and automated threat containment for enterprise AI agents.
 
