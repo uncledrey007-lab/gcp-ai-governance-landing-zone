@@ -16,5 +16,5 @@ resource "google_container_cluster" "ai_autopilot" {
 resource "google_project_iam_member" "ksa_vertex_user" {
   project = var.project_id
   role    = "roles/aiplatform.user"
-  member  = "principal://https://googleapis.com{var.project_number}/locations/global/workloadIdentityPools/${var.project_id}.svc.id.goog/subject/ns/ai-agents/sa/ksa-rag-worker"
+  member  = "principal://iam.googleapis.com/projects/${var.project_number}/locations/global/workloadIdentityPools/${var.project_id}.svc.id.goog/subject/ns/ai-agents/sa/ksa-rag-worker"
 }
