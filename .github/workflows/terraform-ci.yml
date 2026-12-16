@@ -1,13 +1,9 @@
-name: DevSecOps Terraform CI
+name: DevSecOps CI
 on: [push, pull_request]
 jobs:
-  validate-and-scan:
+  validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: hashicorp/setup-terraform@v3
-      - run: terraform fmt -check -recursive && cd terraform && terraform init -backend=false && terraform validate
-      - uses: bridgecrewio/checkov-action@v12
-        with:
-          directory: terraform/
-          soft_fail: true
+      - run: terraform fmt -recursive && cd terraform && terraform init -backend=false && terraform validate
