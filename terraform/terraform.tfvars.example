@@ -1,0 +1,6 @@
+project_id          = "prj-ai-workloads-prod"
+project_number      = "123456789012"
+data_project_number = "987654321098"
+org_id              = "112233445566"
+access_policy_id    = "998877665544"
+region              = "europe-north1"
